@@ -23,3 +23,9 @@
     padding: 5px;
     text-align: justify;
 }
+
+button{
+    padding: 10px;
+    border-radius: 15px;
+    background-color:dodgerblue;
+}
