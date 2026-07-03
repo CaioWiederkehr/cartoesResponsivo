@@ -1,3 +1,9 @@
+#caixa-cartoes{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 100px;
+}
+
 .caixote{
     width: 300px;
     height: 450px;
@@ -6,6 +12,8 @@
     align-items: center;
     border: 1px solid gray;
     border-radius: 15px;
+    box-shadow: 2px 2px 5px 10px #888888;
+
 }
 
 .caixote img{
@@ -27,5 +35,21 @@
 button{
     padding: 10px;
     border-radius: 15px;
-    background-color:dodgerblue;
+    background-color:dodgerblue
+}
+
+header{
+    position: absolute;
+    top: 0px;
+    width: 100%;
+    background-color: gold;
+    text-align: center;
+}
+
+footer{
+    position: absolute;
+    bottom: 0px;
+    width: 100%;
+    background-color: gold;
+    text-align: center;
 }
